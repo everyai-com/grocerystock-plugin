@@ -1,0 +1,32 @@
+{
+  "name": "grocerystock",
+  "version": "1.0.0",
+  "description": "Plan weekly grocery restocks: forecast runout, build restock list, quote basket, compare store tiers, suggest swaps, restock schedule.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://grocery-stock.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/grocerystock-plugin",
+  "license": "MIT",
+  "keywords": [
+    "basket",
+    "build",
+    "compare",
+    "forecast",
+    "list",
+    "quote",
+    "restock",
+    "runout",
+    "schedule",
+    "store",
+    "suggest",
+    "swaps",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "GroceryStock",
+  "documentationUrl": "https://grocery-stock.magicteams.ai/",
+  "supportUrl": "https://grocery-stock.magicteams.ai/support",
+  "privacyPolicyUrl": "https://grocery-stock.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://grocery-stock.magicteams.ai/terms"
+}

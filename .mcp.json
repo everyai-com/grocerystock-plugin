@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grocerystock": {
+      "type": "http",
+      "url": "https://grocery-stock.magicteams.ai/mcp"
+    }
+  }
+}

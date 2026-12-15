@@ -1,0 +1,14 @@
+{
+  "name": "grocerystock",
+  "description": "GroceryStock: Plan weekly grocery restocks.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "grocerystock",
+      "source": "./",
+      "description": "Plan weekly grocery restocks: forecast runout, build restock list, quote basket, compare store tiers, suggest swaps, restock schedule."
+    }
+  ]
+}

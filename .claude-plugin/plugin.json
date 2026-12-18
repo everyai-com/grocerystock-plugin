@@ -1,6 +1,6 @@
 {
   "name": "grocerystock",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan weekly grocery restocks: forecast runout, build restock list, quote basket, compare store tiers, suggest swaps, restock schedule.",
   "author": {
     "name": "Magicteams AI"
